@@ -1,11 +1,33 @@
 ---
 title: Aleks Haskett | Software Engineer
+description: "Aleks Haskett is a full-stack software engineer at J.P. Morgan Chase in Philadelphia, building React, Java/Spring and AWS systems."
 layout: layout.njk
 ---
 
-{# ADD ANIMATION THAT MAKES THE LINKS AT THE TOP BOUNCE ONE BY ONE ONCE THE WELCOME ANIMATION COMPLETES #}
-<div class="home_content">
-    <h1>Welcome</h1>
-    <p class="welcome_text">Explore more about me, my interests, and my work.<br></p>
-    <p class="name_text">Aleks Haskett | Software Engineer</p>
-</div>
+<section class="home_content">
+    <h1 class="home_name">{{ site.name }}</h1>
+
+    <p class="home_role">{{ site.role }} at {{ site.employer }} &middot; {{ site.location }}</p>
+
+    <p class="home_pitch">
+        I build and modernize full-stack systems in
+        <strong>React</strong>, <strong>Java&nbsp;/&nbsp;Spring</strong>, and <strong>AWS</strong> &mdash;
+        most recently an application serving ~2,000 daily users and a re-architected
+        backend handling 15,000+ credit applications a day.
+    </p>
+
+    <div class="home_actions">
+        <a class="btn btn_primary" href="/projects/"
+           onclick="gtag('event', 'home_cta', {event_category: 'engagement', event_label: 'projects'})">View Projects</a>
+
+        <a class="btn btn_secondary" href="/assets/Emad_Haskett_Resume.pdf" target="_blank" rel="noopener noreferrer"
+           onclick="gtag('event', 'resume_download', {event_category: 'engagement', event_label: 'resume_home'})">Download Resume</a>
+
+        <a class="btn btn_secondary" href="mailto:{{ site.email }}"
+           onclick="gtag('event', 'home_cta', {event_category: 'engagement', event_label: 'contact'})">Contact</a>
+    </div>
+
+    <p class="home_email">
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+    </p>
+</section>

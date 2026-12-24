@@ -1,22 +1,23 @@
-<header>
-    <h1 class="nav_header">
-        <a href="/">Aleks Haskett</a>
-    </h1>
+<a class="skip_link" href="#main_content">Skip to content</a>
 
-    <nav class="nav_links">
-        <li><a href="/about/">ABOUT</a></li>
-        <li><a href="/trips/">TRIPS</a></li>
-        <li><a href="/projects/">PROJECTS</a></li>
-        <li><a href="/info/">INFO</a></li>
-        <li><a href="/assets/Emad_Haskett_Resume.pdf" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'resume_download', {event_category: 'engagement', event_label: 'resume'})">
-            RESUME
-        </a>
-        </li>
+<header>
+    <p class="nav_header">
+        <a href="/">{{ site.name }}</a>
+    </p>
+
+    <nav class="nav_links" aria-label="Primary">
+        <ul>
+            <li><a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>ABOUT</a></li>
+            <li><a href="/projects/"{% if page.url == "/projects/" %} aria-current="page"{% endif %}>PROJECTS</a></li>
+            <li><a href="/assets/Emad_Haskett_Resume.pdf" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'resume_download', {event_category: 'engagement', event_label: 'resume'})">RESUME</a></li>
+            <li><a href="/trips/"{% if page.url == "/trips/" %} aria-current="page"{% endif %}>TRIPS</a></li>
+            <li><a href="/info/"{% if page.url == "/info/" %} aria-current="page"{% endif %}>INFO</a></li>
+        </ul>
     </nav>
 
     <div class="banner_links">
-        <a href="mailto:emadahaskett@gmail.com" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'email'})"><i class="fas fa-envelope fa-xl"></i></a>
-        <a href="https://www.linkedin.com/in/emad-haskett/" target="_blank" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'LinkedIn'})"><i class="fab fa-linkedin-in fa-xl"></i></a>
-        <a href="https://github.com/WizenedOak" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'github'})"><i class="fab fa-github fa-xl"></i></a>
+        <a href="mailto:{{ site.email }}" aria-label="Email {{ site.name }}" title="Email" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'email'})"><i class="fas fa-envelope fa-xl" aria-hidden="true"></i></a>
+        <a href="{{ site.linkedin }}" target="_blank" rel="noopener noreferrer" aria-label="{{ site.name }} on LinkedIn" title="LinkedIn" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'LinkedIn'})"><i class="fab fa-linkedin-in fa-xl" aria-hidden="true"></i></a>
+        <a href="{{ site.github }}" target="_blank" rel="noopener noreferrer" aria-label="{{ site.name }} on GitHub" title="GitHub" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'github'})"><i class="fab fa-github fa-xl" aria-hidden="true"></i></a>
     </div>
 </header>

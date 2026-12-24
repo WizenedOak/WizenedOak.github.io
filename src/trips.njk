@@ -1,5 +1,6 @@
 ---
-title: My Trips
+title: Trips | Aleks Haskett
+description: "Photos and notes from recent trips — Portugal, the UK, Switzerland, Spain, Germany and Japan."
 layout: layout.njk
 ---
 <section class="trips_intro">
@@ -12,9 +13,10 @@ layout: layout.njk
 
 <section class="trips_card_container">
     {% for trip in trips %}
-        <div class="trips_card">
+        <button type="button" class="trips_card"
+                aria-label="View photos from {{ trip.title }}, {{ trip.year }}">
             <script type="application/json" class="gallery-data">{{ trip.gallery | dump | safe }}</script>
-            <img src="{{ trip.img }}" alt="{{ trip.alt }}" loading="lazy">
+            <img src="{{ trip.img }}" alt="{{ trip.alt }}" loading="lazy" decoding="async" width="1200" height="900">
             <div class="trips_card_content">
                 <h3>{{ trip.title }}</h3>
                 <div class="trip_meta">
@@ -24,26 +26,25 @@ layout: layout.njk
                 <p class="trip_location">{{ trip.location }}</p>
                 <p>{{ trip.description }}</p>
 
-                <span class="view_trip">View Photos →</span>
+                <span class="view_trip">View Photos &rarr;</span>
             </div>
-        </div>
+        </button>
     {% endfor %}
 </section>
 
-<div class="trip_modal" id="tripModal">
+<div class="trip_modal" id="tripModal" role="dialog" aria-modal="true" aria-label="Trip photo gallery">
     <div class="modal_overlay"></div>
     <div class="modal_content">
-        <button class="modal_close">&times;</button>
-
-        <button class="modal_nav prev">&#10094;</button>
+        <button class="modal_nav prev" type="button" aria-label="Previous photo">&#10094;</button>
 
         <div class="modal_image_wrapper">
             <img id="modalImage" src="" alt="">
             <div class="modal_caption" id="modalCaption"></div>
             <div class="modal_dots" id="modalDots"></div>
+            <button class="modal_close" type="button" aria-label="Close gallery">&times;</button>
         </div>
 
-        <button class="modal_nav next">&#10095;</button>
+        <button class="modal_nav next" type="button" aria-label="Next photo">&#10095;</button>
     </div>
 </div>
 
@@ -66,6 +67,7 @@ layout: layout.njk
         let gallery = [];
         let currentIndex = 0;
         let startX = 0;
+        let lastFocused = null;
 
         function openModal(newGallery) {
             gallery = newGallery || [];
@@ -86,16 +88,23 @@ layout: layout.njk
 
             document.body.style.overflow = "hidden";
             modal.classList.add("active");
+            closeBtn.focus();
         }
 
         function closeModal() {
             modal.classList.remove("active");
             document.body.style.overflow = "";
+            // Send focus back to the card that opened the gallery.
+            if (lastFocused) {
+                lastFocused.focus();
+                lastFocused = null;
+            }
         }
 
         function updateImage() {
             const item = gallery[currentIndex];
             modalImage.src = item.src;
+            modalImage.alt = item.caption || "Trip photo";
             modalCaption.textContent = item.caption || "";
             updateDots();
         }
@@ -114,6 +123,9 @@ layout: layout.njk
             modalDots.innerHTML = "";
             gallery.forEach((_, index) => {
             const dot = document.createElement("span");
+            dot.setAttribute("role", "button");
+            dot.setAttribute("tabindex", "0");
+            dot.setAttribute("aria-label", "Go to photo " + (index + 1));
             dot.addEventListener("click", () => {
                 currentIndex = index;
                 updateImage();
@@ -156,6 +168,7 @@ layout: layout.njk
         // Card Click
         cards.forEach(card => {
             card.addEventListener("click", () => {
+                lastFocused = card;
                 // Get gallery data
                 const scriptTag = card.querySelector(".gallery-data");
                 let parsedGallery = [];
