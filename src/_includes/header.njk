@@ -2,7 +2,7 @@
 
 <header>
     <p class="nav_header">
-        <a href="/">Emad <span class="nav_header_alt">(Aleks)</span> Haskett</a>
+        <a href="/">{{ site.name }}</a>
     </p>
 
     <nav class="nav_links" aria-label="Primary">
@@ -16,8 +16,8 @@
     </nav>
 
     <div class="banner_links">
-        <a href="mailto:{{ site.email }}" aria-label="Email Emad Haskett" title="Email" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'email'})"><i class="fas fa-envelope fa-xl" aria-hidden="true"></i></a>
-        <a href="{{ site.linkedin }}" target="_blank" rel="noopener noreferrer" aria-label="Emad Haskett on LinkedIn" title="LinkedIn" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'LinkedIn'})"><i class="fab fa-linkedin-in fa-xl" aria-hidden="true"></i></a>
-        <a href="{{ site.github }}" target="_blank" rel="noopener noreferrer" aria-label="Emad Haskett on GitHub" title="GitHub" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'github'})"><i class="fab fa-github fa-xl" aria-hidden="true"></i></a>
+        <a href="mailto:{{ site.email }}" aria-label="Email {{ site.name }}" title="Email" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'email'})"><i class="fas fa-envelope fa-xl" aria-hidden="true"></i></a>
+        <a href="{{ site.linkedin }}" target="_blank" rel="noopener noreferrer" aria-label="{{ site.name }} on LinkedIn" title="LinkedIn" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'LinkedIn'})"><i class="fab fa-linkedin-in fa-xl" aria-hidden="true"></i></a>
+        <a href="{{ site.github }}" target="_blank" rel="noopener noreferrer" aria-label="{{ site.name }} on GitHub" title="GitHub" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'github'})"><i class="fab fa-github fa-xl" aria-hidden="true"></i></a>
     </div>
 </header>
