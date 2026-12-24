@@ -3,120 +3,149 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>Website Info</title>
+        <title>Site Info | Emad (Aleks) Haskett</title>
+        <meta name="description" content="How this site was built: Eleventy, Nunjucks, HTML, CSS and JavaScript, deployed with GitHub Actions. Plus credits and acknowledgements." />
+        <meta name="author" content="Emad (Aleks) Haskett" />
+        <link rel="canonical" href="https://www.alekshaskett.com/info/" />
 
+        
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Emad (Aleks) Haskett" />
+        <meta property="og:title" content="Site Info | Emad (Aleks) Haskett" />
+        <meta property="og:description" content="How this site was built: Eleventy, Nunjucks, HTML, CSS and JavaScript, deployed with GitHub Actions. Plus credits and acknowledgements." />
+        <meta property="og:url" content="https://www.alekshaskett.com/info/" />
+        <meta property="og:image" content="https://www.alekshaskett.com/images/about_photos/primary_photo.JPG" />
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link rel="stylesheet" href="/assets/styles.css" />
         <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
-        
+
         
         <link rel="icon" type="image/svg+xml" href="/images/favicons/ah_favicon_montserrat.svg">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/favicons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/favicons/favicon-16x16.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/favicons/apple-touch-icon.png">
-        <link rel="shortcut icon" href="/images/favicons/favicon.ico">  
+        <link rel="shortcut icon" href="/images/favicons/favicon.ico">
+
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-4BJS1ND4FZ"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-4BJS1ND4FZ', {
+                anonymize_ip: true,
+                allow_google_signals: false,
+                allow_ad_personalization_signals: false,
+                client_storage: 'none'
+            });
+        </script>
     </head>
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4BJS1ND4FZ"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-4BJS1ND4FZ', {
-            anonymize_ip: true,
-            allow_google_signals: false,
-            allow_ad_personalization_signals: false,
-            client_storage: 'none'
-        });
-    </script>
-
     <body class="page_layout">
-        <header>
-    <h1 class="nav_header">
-        <a href="/">Aleks Haskett</a>
-    </h1>
+        <a class="skip_link" href="#main_content">Skip to content</a>
 
-    <nav class="nav_links">
-        <li><a href="/about/">ABOUT</a></li>
-        <li><a href="/trips/">TRIPS</a></li>
-        <li><a href="/projects/">PROJECTS</a></li>
-        <li><a href="/info/">INFO</a></li>
-        <li><a href="/assets/Emad_Haskett_Resume.pdf" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'resume_download', {event_category: 'engagement', event_label: 'resume'})">
-            RESUME
-        </a>
-        </li>
+<header>
+    <p class="nav_header">
+        <a href="/">Emad <span class="nav_header_alt">(Aleks)</span> Haskett</a>
+    </p>
+
+    <nav class="nav_links" aria-label="Primary">
+        <ul>
+            <li><a href="/about/">ABOUT</a></li>
+            <li><a href="/projects/">PROJECTS</a></li>
+            <li><a href="/assets/Emad_Haskett_Resume.pdf" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'resume_download', {event_category: 'engagement', event_label: 'resume'})">RESUME</a></li>
+            <li><a href="/trips/">TRIPS</a></li>
+            <li><a href="/info/" aria-current="page">INFO</a></li>
+        </ul>
     </nav>
 
     <div class="banner_links">
-        <a href="mailto:emadahaskett@gmail.com" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'email'})"><i class="fas fa-envelope fa-xl"></i></a>
-        <a href="https://www.linkedin.com/in/emad-haskett/" target="_blank" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'LinkedIn'})"><i class="fab fa-linkedin-in fa-xl"></i></a>
-        <a href="https://github.com/WizenedOak" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'github'})"><i class="fab fa-github fa-xl"></i></a>
+        <a href="mailto:emadahaskett@gmail.com" aria-label="Email Emad Haskett" title="Email" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'email'})"><i class="fas fa-envelope fa-xl" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/emad-haskett/" target="_blank" rel="noopener noreferrer" aria-label="Emad Haskett on LinkedIn" title="LinkedIn" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'LinkedIn'})"><i class="fab fa-linkedin-in fa-xl" aria-hidden="true"></i></a>
+        <a href="https://github.com/WizenedOak" target="_blank" rel="noopener noreferrer" aria-label="Emad Haskett on GitHub" title="GitHub" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'github'})"><i class="fab fa-github fa-xl" aria-hidden="true"></i></a>
     </div>
 </header>
 
-        <main>
+
+        <main id="main_content">
         
 <section class="info_card_container">
     <div class="info_card">
         <div class="info_content">
             <h2>About This Site</h2>
             <p>
-                <strong>Thank you</strong> for taking the time to look at my website - I truly appreciate it. Alot of time went into the designing, coding, and 
-                content creating for it, with me going through multiple iterations of it all. 
+                <strong>Thank you</strong> for taking the time to look at my website &mdash; I truly appreciate it.
+                A lot of time went into designing, coding, and creating content for it, and I went through multiple
+                iterations of all three.
                 <br><br>
-                While no project is ever perfect, I believe in continuous improvement.  If you notice anything or have any 
-                suggestions feel free to reach out to me and let me know!
+                While no project is ever perfect, I believe in continuous improvement. If you notice anything or have
+                any suggestions, feel free to
+                <a href="mailto:emadahaskett@gmail.com">reach out at emadahaskett@gmail.com</a> and let me know!
             </p>
-
         </div>
 
         <div class="info_content">
             <h2>Tools Used</h2>
             <p>
-                This website was centered around <strong>HTML</strong>, <strong>CSS</strong>, and 
-                <strong>JavaScript</strong>,  with <strong>Nunjucks</strong> for templating and 
+                This website is built with <strong>HTML</strong>, <strong>CSS</strong>, and
+                <strong>JavaScript</strong>, with <strong>Nunjucks</strong> for templating and
                 <strong>Eleventy (11ty)</strong> as the static site generator.
                 <br><br>
-                Deployment and automation are handled through <strong>GitHub Actions</strong>. 
-                You can explore the documentation for each technology <strong>clicking the icons below</strong>, 
+                Deployment and automation are handled through <strong>GitHub Actions</strong>.
+                You can explore the documentation for each technology by <strong>clicking the icons below</strong>,
                 or view the full source code via the GitHub link.
             </p>
             <div class="info_icons">
-                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-html5 fa-2xl"></i></a>
-                <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-js fa-2xl"></i></a>
-                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-css3 fa-2xl"></i></i></a>
-                <a href="https://github.com/WizenedOak/WizenedOak.github.io" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github fa-2xl"></i></a>
-                <a href="https://mozilla.github.io/nunjucks/" target="_blank" rel="noopener noreferrer"><img src="/images/nunjucks.svg" alt="Nunjucks Logo"></i></a>
-                <a href="https://www.11ty.dev/" target="_blank" rel="noopener noreferrer"><img src="/images/eleventy.svg" alt="11ty Logo"></a>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer" aria-label="HTML documentation on MDN" title="HTML"><i class="fa-brands fa-html5 fa-2xl" aria-hidden="true"></i></a>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" aria-label="JavaScript documentation on MDN" title="JavaScript"><i class="fa-brands fa-js fa-2xl" aria-hidden="true"></i></a>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer" aria-label="CSS documentation on MDN" title="CSS"><i class="fa-brands fa-css3 fa-2xl" aria-hidden="true"></i></a>
+                <a href="https://github.com/WizenedOak/WizenedOak.github.io" target="_blank" rel="noopener noreferrer" aria-label="Source code for this site on GitHub" title="Source on GitHub"><i class="fa-brands fa-github fa-2xl" aria-hidden="true"></i></a>
+                <a href="https://mozilla.github.io/nunjucks/" target="_blank" rel="noopener noreferrer" aria-label="Nunjucks documentation" title="Nunjucks"><img src="/images/nunjucks.svg" alt="" width="35" height="35"></a>
+                <a href="https://www.11ty.dev/" target="_blank" rel="noopener noreferrer" aria-label="Eleventy documentation" title="Eleventy"><img src="/images/eleventy.svg" alt="" width="35" height="35"></a>
             </div>
         </div>
 
         <div class="info_content">
             <h2>Acknowledgements</h2>
             <p>
-                As always, this site was not created in a vaccuum and I would like to give credit where it is due.
+                As always, this site was not created in a vacuum, and I would like to give credit where it is due.
                 <br><br>
-                The background map was created using <strong><a href="https://mapstyler.dev4pgh.com/" target="_blank" rel="noopener noreferrer">mapstyler.dev4pgh.com</a></strong> created by the Dev4PGH team.
+                The background map was created using
+                <strong><a href="https://mapstyler.dev4pgh.com/" target="_blank" rel="noopener noreferrer">mapstyler.dev4pgh.com</a></strong>,
+                created by the Dev4PGH team.
                 <br><br>
-                Design inspiration came from a variety of places with the main sources of inspiration being from:
+                Design inspiration came from a variety of places, with the main sources being:
                 <br>
-                - <strong><a href="https://www.victoriapuckkaram.com/" target="_blank" rel="noopener noreferrer">victoriapuckkaram.com</a></strong>
+                &ndash; <strong><a href="https://www.victoriapuckkaram.com/" target="_blank" rel="noopener noreferrer">victoriapuckkaram.com</a></strong>
                 <br>
-                - <strong><a href="https://www.jareddillard.com/" target="_blank" rel="noopener noreferrer">jareddillard.com</a></strong>
+                &ndash; <strong><a href="https://www.jareddillard.com/" target="_blank" rel="noopener noreferrer">jareddillard.com</a></strong>
                 <br><br>
-                I also relied on <strong>numerous community resources and tutorials</strong> to develop components on this site. 
-                While there are too many to list individually, I would like to thank them regardless.
+                I also relied on <strong>numerous community resources and tutorials</strong> to develop components on
+                this site. While there are too many to list individually, I would like to thank them regardless.
             </p>
         </div>
     </div>
 </section>
+
         </main>
 
         <footer>
-    <h2>© 2026 Aleks Haskett</h2>
-    <h3>Last Updated: Feb 22 2026</h3>
+    <p class="footer_contact">
+        <a href="mailto:emadahaskett@gmail.com" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'email_footer'})">emadahaskett@gmail.com</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/emad-haskett/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/WizenedOak" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span aria-hidden="true">·</span>
+        <a href="/assets/Emad_Haskett_Resume.pdf" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'resume_download', {event_category: 'engagement', event_label: 'resume_footer'})">Resume</a>
+    </p>
+    <p class="footer_meta">&copy; 2026 Emad (Aleks) Haskett &middot; Last updated December 24, 2026</p>
 </footer>
+
 
         <script>
             (function() {
@@ -126,6 +155,7 @@
                 window.addEventListener('scroll', function() {
                     let scrollTop = window.scrollY;
                     let docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                    if (docHeight <= 0) return;
                     let scrollPercent = Math.round((scrollTop / docHeight) * 100);
 
                     scrollMarks.forEach(function(mark) {
@@ -139,7 +169,7 @@
                             });
                         }
                     });
-                });
+                }, { passive: true });
             })();
         </script>
     </body>

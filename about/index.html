@@ -3,76 +3,91 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>About Me</title>
+        <title>About | Emad (Aleks) Haskett</title>
+        <meta name="description" content="Software engineer at J.P. Morgan Chase in Philadelphia. George Washington University, Computer Engineering. Grew up across nine countries." />
+        <meta name="author" content="Emad (Aleks) Haskett" />
+        <link rel="canonical" href="https://www.alekshaskett.com/about/" />
 
+        
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Emad (Aleks) Haskett" />
+        <meta property="og:title" content="About | Emad (Aleks) Haskett" />
+        <meta property="og:description" content="Software engineer at J.P. Morgan Chase in Philadelphia. George Washington University, Computer Engineering. Grew up across nine countries." />
+        <meta property="og:url" content="https://www.alekshaskett.com/about/" />
+        <meta property="og:image" content="https://www.alekshaskett.com/images/about_photos/primary_photo.JPG" />
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link rel="stylesheet" href="/assets/styles.css" />
         <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
-        
+
         
         <link rel="icon" type="image/svg+xml" href="/images/favicons/ah_favicon_montserrat.svg">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/favicons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/favicons/favicon-16x16.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/favicons/apple-touch-icon.png">
-        <link rel="shortcut icon" href="/images/favicons/favicon.ico">  
+        <link rel="shortcut icon" href="/images/favicons/favicon.ico">
+
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-4BJS1ND4FZ"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-4BJS1ND4FZ', {
+                anonymize_ip: true,
+                allow_google_signals: false,
+                allow_ad_personalization_signals: false,
+                client_storage: 'none'
+            });
+        </script>
     </head>
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4BJS1ND4FZ"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-4BJS1ND4FZ', {
-            anonymize_ip: true,
-            allow_google_signals: false,
-            allow_ad_personalization_signals: false,
-            client_storage: 'none'
-        });
-    </script>
-
     <body class="page_layout">
-        <header>
-    <h1 class="nav_header">
-        <a href="/">Aleks Haskett</a>
-    </h1>
+        <a class="skip_link" href="#main_content">Skip to content</a>
 
-    <nav class="nav_links">
-        <li><a href="/about/">ABOUT</a></li>
-        <li><a href="/trips/">TRIPS</a></li>
-        <li><a href="/projects/">PROJECTS</a></li>
-        <li><a href="/info/">INFO</a></li>
-        <li><a href="/assets/Emad_Haskett_Resume.pdf" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'resume_download', {event_category: 'engagement', event_label: 'resume'})">
-            RESUME
-        </a>
-        </li>
+<header>
+    <p class="nav_header">
+        <a href="/">Emad <span class="nav_header_alt">(Aleks)</span> Haskett</a>
+    </p>
+
+    <nav class="nav_links" aria-label="Primary">
+        <ul>
+            <li><a href="/about/" aria-current="page">ABOUT</a></li>
+            <li><a href="/projects/">PROJECTS</a></li>
+            <li><a href="/assets/Emad_Haskett_Resume.pdf" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'resume_download', {event_category: 'engagement', event_label: 'resume'})">RESUME</a></li>
+            <li><a href="/trips/">TRIPS</a></li>
+            <li><a href="/info/">INFO</a></li>
+        </ul>
     </nav>
 
     <div class="banner_links">
-        <a href="mailto:emadahaskett@gmail.com" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'email'})"><i class="fas fa-envelope fa-xl"></i></a>
-        <a href="https://www.linkedin.com/in/emad-haskett/" target="_blank" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'LinkedIn'})"><i class="fab fa-linkedin-in fa-xl"></i></a>
-        <a href="https://github.com/WizenedOak" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'github'})"><i class="fab fa-github fa-xl"></i></a>
+        <a href="mailto:emadahaskett@gmail.com" aria-label="Email Emad Haskett" title="Email" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'email'})"><i class="fas fa-envelope fa-xl" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/emad-haskett/" target="_blank" rel="noopener noreferrer" aria-label="Emad Haskett on LinkedIn" title="LinkedIn" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'LinkedIn'})"><i class="fab fa-linkedin-in fa-xl" aria-hidden="true"></i></a>
+        <a href="https://github.com/WizenedOak" target="_blank" rel="noopener noreferrer" aria-label="Emad Haskett on GitHub" title="GitHub" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'github'})"><i class="fab fa-github fa-xl" aria-hidden="true"></i></a>
     </div>
 </header>
 
-        <main>
+
+        <main id="main_content">
         
-
-
 <section class="about_card_container">
     <div class="about_card">
         <div class="about_content">
             <div class="about_image">
-                <img src="/images/about_photos/primary_photo.JPG" alt="Headshot of me">
+                <img src="/images/about_photos/primary_photo.JPG" alt="Headshot of Emad (Aleks) Haskett"
+                     width="1000" height="1250" fetchpriority="high" decoding="async">
             </div>
             <div class="about_text">
                 <h2>About Me</h2>
                 <p>
-                    Hello! My name is Emad, though most people call me Aleks. I graduated from George Washington University in 2024, where I 
-                    studied Computer Engineering with a minor in Computer Science. 
+                    Hello! My name is Emad, though most people call me Aleks. I graduated from George Washington
+                    University in 2024, where I studied Computer Engineering with a minor in Computer Science.
                 </p>
                 <p>
-                    Today, I work as a software engineer building and 
+                    Today I'm a software engineer at J.P. Morgan Chase, based in Philadelphia, building and
                     maintaining large-scale enterprise systems designed to be reliable, efficient, and resilient.
                 </p>
             </div>
@@ -82,82 +97,218 @@
             <div class="about_text">
                 <h2>My Story</h2>
                 <p>
-                    I was born in Virginia but spent most of my childhood overseas. I’m Egyptian-American, my mom is Egyptian and my 
-                    dad is American, and I have one younger sister who I am very close with.
+                    I was born in Virginia but spent most of my childhood overseas. I'm Egyptian-American &mdash; my mom
+                    is Egyptian and my dad is American &mdash; and I have one younger sister who I am very close with.
                 </p>
                 <p>
-                    Because of my father’s work with the Red Cross and later the U.S. Department of State, my family moved every 
-                    two years. In total, I've lived in nine countries: the United States, Egypt, Kenya, Indonesia, Panama, Mexico, Serbia, 
-                    Saudi Arabia, and the UAE.
+                    Because of my father's work with the Red Cross and later the U.S. Department of State, my family
+                    moved every two years. In total, I've lived in nine countries: the United States, Egypt, Kenya,
+                    Indonesia, Panama, Mexico, Serbia, Saudi Arabia, and the UAE.
                 </p>
                 <p>
-                    Constant movement taught me adaptability early. It also gave me a deep appreciation for different perspectives, 
-                    cultures, and ways of thinking - something that influences both how I collaborate and how I approach engineering 
-                    problems today.
+                    Constant movement taught me adaptability early. It also gave me a deep appreciation for different
+                    perspectives, cultures, and ways of thinking &mdash; something that influences both how I
+                    collaborate and how I approach engineering problems today.
                 </p>
             </div>
             <div class="about_image">
-                <img src="/images/about_photos/family_photo.jpg" alt="Photo of me as a child">
+                <img src="/images/about_photos/family_photo.jpg" alt="Emad as a child with his family"
+                     width="1000" height="1250" loading="lazy" decoding="async">
             </div>
         </div>
 
         <div class="about_content">
             <div class="about_text">
                 <h2>My Work</h2>
-                <p>
-                    Professionally, I work building systems that are structured and dependable. At J.P. Morgan Chase, I help modernize and maintain 
-                    enterprise applications that process thousands of credit applications daily. Working in financial systems has strengthened 
-                    my focus on scalability, reliability, and clear communication between teams.
-                </p>
-                <p>
-                    During college, I also worked as a research assistant exploring AI hardware optimization and as a learning assistant helping 
-                    students grasp complex engineering concepts.
-                </p>
+
+                <div class="role">
+                    <div class="role_head">
+                        <h3>Software Engineer I &mdash; J.P. Morgan Chase</h3>
+                        <span class="role_dates">Aug 2024 &ndash; Present &middot; Wilmington, DE</span>
+                    </div>
+
+                    <p class="role_sub">Full-stack Engineer, Service Product Group &middot; May 2026 &ndash; Present</p>
+                    <ul class="role_bullets">
+                        <li>
+                            Built a credit card and credit line increase status application in React and Java/Spring
+                            that <strong>~2,000 customer service specialists use daily</strong> to explain approvals,
+                            declines, and next steps to customers.
+                        </li>
+                        <li>
+                            Modernized AWS infrastructure (ECS, ALBs, NLBs, Route&nbsp;53) and reworked the team's
+                            Jenkins/Spinnaker/Terraform pipeline, then designed a multi-region blue-green deployment
+                            pattern that simplified rollback.
+                        </li>
+                        <li>
+                            <strong>Cut new-hire ramp-up time in half</strong> by overhauling onboarding docs and
+                            process, absorbing ~50% team growth without slowing delivery.
+                        </li>
+                    </ul>
+
+                    <p class="role_sub">Backend Engineer, Auto Originations &middot; Aug 2024 &ndash; May 2026</p>
+                    <ul class="role_bullets">
+                        <li>
+                            Spearheaded a modernization initiative across Auto Technologies, coordinating upstream and
+                            downstream teams to re-architect systems handling
+                            <strong>15,000+ credit applications a day</strong>.
+                        </li>
+                        <li>
+                            Designed the replacement serverless architecture (AWS Lambda, MongoDB, Java/Spring) and the
+                            legacy-to-new data mappings, consolidating several legacy services into one application and
+                            backfilling historical data to keep records consistent.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="role">
+                    <div class="role_head">
+                        <h3>Software Engineer Intern &mdash; J.P. Morgan Chase</h3>
+                        <span class="role_dates">Jun 2023 &ndash; Aug 2023 &middot; Wilmington, DE</span>
+                    </div>
+                    <ul class="role_bullets">
+                        <li>
+                            Built a proof of concept with Apache Flink, Cassandra, and AWS EKS, and presented the
+                            findings and recommendations to the team.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="role">
+                    <div class="role_head">
+                        <h3>George Washington University</h3>
+                        <span class="role_dates">Sep 2020 &ndash; May 2024 &middot; Washington, DC</span>
+                    </div>
+                    <ul class="role_bullets">
+                        <li>
+                            B.S. in Computer Engineering, minor in Computer Science. Worked as a research assistant on
+                            AI hardware optimization and as a learning assistant helping students through complex
+                            engineering concepts.
+                        </li>
+                    </ul>
+                </div>
             </div>
             <div class="about_image">
-                <img src="/images/about_photos/work_photo.jpeg" alt="Professional photo">
+                <img src="/images/about_photos/work_photo.jpeg" alt="Emad at work"
+                     width="1000" height="1250" loading="lazy" decoding="async">
             </div>
         </div>
 
         <div class="about_content">
             <div class="about_image">
-                <img src="/images/about_photos/hobbies_photo.JPG" alt="Photo of me hiking">
+                <img src="/images/about_photos/hobbies_photo.JPG" alt="Emad hiking"
+                     width="1000" height="1250" loading="lazy" decoding="async">
             </div>
             <div class="about_text">
                 <h2>My Interests</h2>
                 <p>
-                    One of my favorite things to do is to go traveling. Due to my upbringing I love getting the chance to see new places and experience
-                    their culture. I also greatly enjoy running long distance and recently have picked up listening to Audiobooks, with my favorite genre
-                    being Fantasy. In my free time I greatly enjoy playing video games with my friends, with recent favorites being Baldur's Gate III
-                    and Rocket League. I have also found great enjoyment recently in working on my personal projects.
+                    One of my favorite things to do is travel. Because of my upbringing, I love getting the chance to
+                    see new places and experience their culture. I also greatly enjoy running long distance, and I've
+                    recently picked up audiobooks &mdash; fantasy being my favorite genre. In my free time I enjoy
+                    playing video games with my friends, with recent favorites being Baldur's Gate III and Rocket
+                    League. Lately I've found a lot of enjoyment in working on my personal projects.
                 </p>
+            </div>
+        </div>
+
+        <div class="about_content about_skills_block">
+            <div class="about_text about_text_wide">
+                <h2>What I Work With</h2>
+                <p class="skills_note">
+                    Everything below is something I've shipped or worked in professionally &mdash; it matches
+                    <a href="/assets/Emad_Haskett_Resume.pdf" target="_blank" rel="noopener noreferrer">my resume</a>
+                    one to one.
+                </p>
+
+                <div class="skill_group">
+                    <h3>Languages</h3>
+                    <div class="tech_stack">
+                        <span class="tech_pill">Java</span>
+                        <span class="tech_pill">JavaScript</span>
+                        <span class="tech_pill">Python</span>
+                        <span class="tech_pill">Node.js</span>
+                        <span class="tech_pill">C</span>
+                        <span class="tech_pill">Kotlin</span>
+                    </div>
+                </div>
+
+                <div class="skill_group">
+                    <h3>Frameworks</h3>
+                    <div class="tech_stack">
+                        <span class="tech_pill">Spring</span>
+                        <span class="tech_pill">React</span>
+                    </div>
+                </div>
+
+                <div class="skill_group">
+                    <h3>Cloud &amp; Tools</h3>
+                    <div class="tech_stack">
+                        <span class="tech_pill">AWS (ECS, EC2, S3, Lambda, DynamoDB, CloudWatch)</span>
+                        <span class="tech_pill">MongoDB</span>
+                        <span class="tech_pill">Kafka</span>
+                        <span class="tech_pill">Kubernetes</span>
+                        <span class="tech_pill">Docker</span>
+                        <span class="tech_pill">Terraform</span>
+                        <span class="tech_pill">Jenkins</span>
+                        <span class="tech_pill">Spinnaker</span>
+                        <span class="tech_pill">Splunk</span>
+                        <span class="tech_pill">Dynatrace</span>
+                        <span class="tech_pill">Flink</span>
+                    </div>
+                </div>
+
+                <div class="skill_group">
+                    <h3>Spoken Languages</h3>
+                    <div class="tech_stack">
+                        <span class="tech_pill">English (Native)</span>
+                        <span class="tech_pill">German (A2)</span>
+                        <span class="tech_pill">Arabic (A1)</span>
+                        <span class="tech_pill">Spanish (A1)</span>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
 </section>
 
 <script>
-const sections = document.querySelectorAll('.about_content');
+(function () {
+  const sections = document.querySelectorAll('.about_content');
+  if (!('IntersectionObserver' in window)) {
+    sections.forEach(s => s.classList.add('visible'));
+    return;
+  }
 
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      sections.forEach(sec => sec.classList.remove('visible'));
-      entry.target.classList.add('visible');
-    }
-  });
-}, {
-  threshold: 0.6
-});
+  // Reveal once and stay revealed. The old version used threshold 0.35 and
+  // cleared every other section, so on narrow screens a section taller than
+  // the viewport could never hit the threshold and its photo never appeared.
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0, rootMargin: '0px 0px -12% 0px' });
 
-sections.forEach(section => observer.observe(section));
+  sections.forEach(section => observer.observe(section));
+})();
 </script>
+
         </main>
 
         <footer>
-    <h2>© 2026 Aleks Haskett</h2>
-    <h3>Last Updated: Feb 22 2026</h3>
+    <p class="footer_contact">
+        <a href="mailto:emadahaskett@gmail.com" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'email_footer'})">emadahaskett@gmail.com</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/emad-haskett/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/WizenedOak" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span aria-hidden="true">·</span>
+        <a href="/assets/Emad_Haskett_Resume.pdf" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'resume_download', {event_category: 'engagement', event_label: 'resume_footer'})">Resume</a>
+    </p>
+    <p class="footer_meta">&copy; 2026 Emad (Aleks) Haskett &middot; Last updated December 24, 2026</p>
 </footer>
+
 
         <script>
             (function() {
@@ -167,6 +318,7 @@ sections.forEach(section => observer.observe(section));
                 window.addEventListener('scroll', function() {
                     let scrollTop = window.scrollY;
                     let docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                    if (docHeight <= 0) return;
                     let scrollPercent = Math.round((scrollTop / docHeight) * 100);
 
                     scrollMarks.forEach(function(mark) {
@@ -180,7 +332,7 @@ sections.forEach(section => observer.observe(section));
                             });
                         }
                     });
-                });
+                }, { passive: true });
             })();
         </script>
     </body>

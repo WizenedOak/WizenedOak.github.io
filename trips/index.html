@@ -3,59 +3,75 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>My Trips</title>
+        <title>Trips | Emad (Aleks) Haskett</title>
+        <meta name="description" content="Photos and notes from recent trips — Portugal, the UK, Switzerland, Spain, Germany and Japan." />
+        <meta name="author" content="Emad (Aleks) Haskett" />
+        <link rel="canonical" href="https://www.alekshaskett.com/trips/" />
 
+        
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Emad (Aleks) Haskett" />
+        <meta property="og:title" content="Trips | Emad (Aleks) Haskett" />
+        <meta property="og:description" content="Photos and notes from recent trips — Portugal, the UK, Switzerland, Spain, Germany and Japan." />
+        <meta property="og:url" content="https://www.alekshaskett.com/trips/" />
+        <meta property="og:image" content="https://www.alekshaskett.com/images/about_photos/primary_photo.JPG" />
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link rel="stylesheet" href="/assets/styles.css" />
         <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
-        
+
         
         <link rel="icon" type="image/svg+xml" href="/images/favicons/ah_favicon_montserrat.svg">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/favicons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/favicons/favicon-16x16.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/favicons/apple-touch-icon.png">
-        <link rel="shortcut icon" href="/images/favicons/favicon.ico">  
+        <link rel="shortcut icon" href="/images/favicons/favicon.ico">
+
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-4BJS1ND4FZ"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-4BJS1ND4FZ', {
+                anonymize_ip: true,
+                allow_google_signals: false,
+                allow_ad_personalization_signals: false,
+                client_storage: 'none'
+            });
+        </script>
     </head>
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4BJS1ND4FZ"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-4BJS1ND4FZ', {
-            anonymize_ip: true,
-            allow_google_signals: false,
-            allow_ad_personalization_signals: false,
-            client_storage: 'none'
-        });
-    </script>
-
     <body class="page_layout">
-        <header>
-    <h1 class="nav_header">
-        <a href="/">Aleks Haskett</a>
-    </h1>
+        <a class="skip_link" href="#main_content">Skip to content</a>
 
-    <nav class="nav_links">
-        <li><a href="/about/">ABOUT</a></li>
-        <li><a href="/trips/">TRIPS</a></li>
-        <li><a href="/projects/">PROJECTS</a></li>
-        <li><a href="/info/">INFO</a></li>
-        <li><a href="/assets/Emad_Haskett_Resume.pdf" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'resume_download', {event_category: 'engagement', event_label: 'resume'})">
-            RESUME
-        </a>
-        </li>
+<header>
+    <p class="nav_header">
+        <a href="/">Emad <span class="nav_header_alt">(Aleks)</span> Haskett</a>
+    </p>
+
+    <nav class="nav_links" aria-label="Primary">
+        <ul>
+            <li><a href="/about/">ABOUT</a></li>
+            <li><a href="/projects/">PROJECTS</a></li>
+            <li><a href="/assets/Emad_Haskett_Resume.pdf" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'resume_download', {event_category: 'engagement', event_label: 'resume'})">RESUME</a></li>
+            <li><a href="/trips/" aria-current="page">TRIPS</a></li>
+            <li><a href="/info/">INFO</a></li>
+        </ul>
     </nav>
 
     <div class="banner_links">
-        <a href="mailto:emadahaskett@gmail.com" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'email'})"><i class="fas fa-envelope fa-xl"></i></a>
-        <a href="https://www.linkedin.com/in/emad-haskett/" target="_blank" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'LinkedIn'})"><i class="fab fa-linkedin-in fa-xl"></i></a>
-        <a href="https://github.com/WizenedOak" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'github'})"><i class="fab fa-github fa-xl"></i></a>
+        <a href="mailto:emadahaskett@gmail.com" aria-label="Email Emad Haskett" title="Email" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'email'})"><i class="fas fa-envelope fa-xl" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/emad-haskett/" target="_blank" rel="noopener noreferrer" aria-label="Emad Haskett on LinkedIn" title="LinkedIn" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'LinkedIn'})"><i class="fab fa-linkedin-in fa-xl" aria-hidden="true"></i></a>
+        <a href="https://github.com/WizenedOak" target="_blank" rel="noopener noreferrer" aria-label="Emad Haskett on GitHub" title="GitHub" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'github'})"><i class="fab fa-github fa-xl" aria-hidden="true"></i></a>
     </div>
 </header>
 
-        <main>
+
+        <main id="main_content">
         <section class="trips_intro">
   <h2>Travel & Exploration</h2>
   <p>
@@ -66,9 +82,10 @@
 
 <section class="trips_card_container">
     
-        <div class="trips_card">
+        <button type="button" class="trips_card"
+                aria-label="View photos from Portugal, 2026">
             <script type="application/json" class="gallery-data">[{"src":"/images/trip_photos/portugal/portugal1.JPG","caption":"Sunrise view from the Luis I Bridge overlooking the Ribeira do Porto."},{"src":"/images/trip_photos/portugal/portugal2.JPG","caption":"Bosco Porto at sunset, a beautiful outdoor garden bar."},{"src":"/images/trip_photos/portugal/portugal3.JPG","caption":"Drinks with my cousin at Bosco Porto."},{"src":"/images/trip_photos/portugal/portugal4.JPG","caption":"Selfie on the Luis I Bridge overlooking the Ribeira de Gaia."},{"src":"/images/trip_photos/portugal/portugal5.JPG","caption":"Photo of the Santuario de Cristo Rei in Lisbon."},{"src":"/images/trip_photos/portugal/portugal6.JPG","caption":"Photo of the Ponte 25 de Abril bridge."},{"src":"/images/trip_photos/portugal/portugal7.JPG","caption":"Family selfie at the Castelo de Sao Jorge."}]</script>
-            <img src="/images/trip_highlights/portugal_highlight.JPG" alt="Highlight photo from my Portugal trip" loading="lazy">
+            <img src="/images/trip_highlights/portugal_highlight.JPG" alt="Highlight photo from my Portugal trip" loading="lazy" decoding="async" width="1200" height="900">
             <div class="trips_card_content">
                 <h3>Portugal</h3>
                 <div class="trip_meta">
@@ -78,13 +95,14 @@
                 <p class="trip_location">Lisbon &amp; Porto</p>
                 <p>Spent New Years 2026 in Portugal. This was my first time in the country and it certainly won’t be my last. I got to see Lisbon and Porto and loved every bit of it.</p>
 
-                <span class="view_trip">View Photos →</span>
+                <span class="view_trip">View Photos &rarr;</span>
             </div>
-        </div>
+        </button>
     
-        <div class="trips_card">
+        <button type="button" class="trips_card"
+                aria-label="View photos from United Kingdom, 2025">
             <script type="application/json" class="gallery-data">[{"src":"/images/trip_photos/united_kingdom/uk1.JPG","caption":"Street in Kensigton just by Hyde Park."},{"src":"/images/trip_photos/united_kingdom/uk2.JPG","caption":"Me and some friends snacking after a night out."},{"src":"/images/trip_photos/united_kingdom/uk3.JPG","caption":"A photo of the Shard building in the evening."},{"src":"/images/trip_photos/united_kingdom/uk4.JPG","caption":"Me and my friends at Big Ben."},{"src":"/images/trip_photos/united_kingdom/uk5.JPG","caption":"A photo of Tower Bridge in the evening."}]</script>
-            <img src="/images/trip_highlights/london_highlight.JPG" alt="Highlight photo from my London trip" loading="lazy">
+            <img src="/images/trip_highlights/london_highlight.JPG" alt="Highlight photo from my London trip" loading="lazy" decoding="async" width="1200" height="900">
             <div class="trips_card_content">
                 <h3>United Kingdom</h3>
                 <div class="trip_meta">
@@ -92,15 +110,16 @@
                     <span>3 Days</span>
                 </div>
                 <p class="trip_location">London</p>
-                <p>Went to the sunny UK to visit a friend. Despite what you might believe, the weather was wonderful. I spent my days sightseeing and enjoying a nice pint of Guinness.</p>
+                <p>A long weekend in London visiting a friend. We got lucky with the weather, so I spent my days sightseeing and enjoying a nice pint of Guinness.</p>
 
-                <span class="view_trip">View Photos →</span>
+                <span class="view_trip">View Photos &rarr;</span>
             </div>
-        </div>
+        </button>
     
-        <div class="trips_card">
+        <button type="button" class="trips_card"
+                aria-label="View photos from Japan, 2025">
             <script type="application/json" class="gallery-data">[{"src":"/images/trip_photos/japan/japan1.JPG","caption":"Festival me and my friend encountered in Shinjuku, Tokyo."},{"src":"/images/trip_photos/japan/japan2.JPG","caption":"Side street in Tokyo."},{"src":"/images/trip_photos/japan/japan3.JPG","caption":"Red gate pathway at Fushimi Inari Taisha in Kyoto."},{"src":"/images/trip_photos/japan/japan4.JPG","caption":"View of the countryside from the Mt Fuji Express train."},{"src":"/images/trip_photos/japan/japan5.JPG","caption":"Side street in Kyoto in the rain."},{"src":"/images/trip_photos/japan/japan6.JPG","caption":"Rainy and foggy hike down from Mt Fuji."}]</script>
-            <img src="/images/trip_highlights/japan_highlight.JPG" alt="Highlight photo from my Japan trip" loading="lazy">
+            <img src="/images/trip_highlights/japan_highlight.JPG" alt="Highlight photo from my Japan trip" loading="lazy" decoding="async" width="1200" height="900">
             <div class="trips_card_content">
                 <h3>Japan</h3>
                 <div class="trip_meta">
@@ -110,13 +129,14 @@
                 <p class="trip_location">Tokyo, Kyoto, Osaka</p>
                 <p>Finally got around to visiting Japan. This trip was unlike any I had taken before. I loved learning about the culture, history, and getting to reconnect with a close friend from high school.</p>
 
-                <span class="view_trip">View Photos →</span>
+                <span class="view_trip">View Photos &rarr;</span>
             </div>
-        </div>
+        </button>
     
-        <div class="trips_card">
+        <button type="button" class="trips_card"
+                aria-label="View photos from Germany, 2024">
             <script type="application/json" class="gallery-data">[{"src":"/images/trip_photos/germany/germany1.JPG","caption":"Clock tower in Salzburg(In Austria)."},{"src":"/images/trip_photos/germany/germany2.JPG","caption":"Me and my freind celebrating Germany's win against Scotland in the opening Euro 2024 Football match."},{"src":"/images/trip_photos/germany/germany3.JPG","caption":"Photo of the Eisbach in the Englischer Garten in Munich at sunset."},{"src":"/images/trip_photos/germany/germany4.JPG","caption":"Photo of me and my friends at Olympia near Regensburg."},{"src":"/images/trip_photos/germany/germany5.JPG","caption":"Photo from an open viewing area in Munich for the Euro 2024 match of Germany vs Hungary."}]</script>
-            <img src="/images/trip_highlights/germany_highlight.JPG" alt="Highlight photo from my Germany trip" loading="lazy">
+            <img src="/images/trip_highlights/germany_highlight.JPG" alt="Highlight photo from my Germany trip" loading="lazy" decoding="async" width="1200" height="900">
             <div class="trips_card_content">
                 <h3>Germany</h3>
                 <div class="trip_meta">
@@ -126,13 +146,14 @@
                 <p class="trip_location">Regensburg, Munich</p>
                 <p>As a part of my grad trip I decided to visit my friend in Germany. Perfect timing too as it was during the Euro Cup hosted in Germany.</p>
 
-                <span class="view_trip">View Photos →</span>
+                <span class="view_trip">View Photos &rarr;</span>
             </div>
-        </div>
+        </button>
     
-        <div class="trips_card">
+        <button type="button" class="trips_card"
+                aria-label="View photos from Switzerland, 2024">
             <script type="application/json" class="gallery-data">[{"src":"/images/trip_photos/switzerland/switzerland1.JPG","caption":"Photo taken of Geneva from Cathedrale Saint-Pierre."},{"src":"/images/trip_photos/switzerland/switzerland2.JPG","caption":"Photo of myself taken by sister in Geneva."},{"src":"/images/trip_photos/switzerland/switzerland3.JPG","caption":"Street in Bern."},{"src":"/images/trip_photos/switzerland/switzerland4.JPG","caption":"Photo of Interlaken taken from halfway up Harder Kulm."},{"src":"/images/trip_photos/switzerland/switzerland5.JPG","caption":"Photo of Zytglogge clock tower in Bern."}]</script>
-            <img src="/images/trip_highlights/switzerland_highlight.jpg" alt="Highlight photo from my Switzerland trip" loading="lazy">
+            <img src="/images/trip_highlights/switzerland_highlight.jpg" alt="Highlight photo from my Switzerland trip" loading="lazy" decoding="async" width="1200" height="900">
             <div class="trips_card_content">
                 <h3>Switzerland</h3>
                 <div class="trip_meta">
@@ -142,13 +163,14 @@
                 <p class="trip_location">Geneva, Bern, Zurich</p>
                 <p>Went to Switzerland with my sister. This might be one of my favorite trips in recent memory, the cities and weather were beautiful. I also got a chance to use my German to get around which was so cool.</p>
 
-                <span class="view_trip">View Photos →</span>
+                <span class="view_trip">View Photos &rarr;</span>
             </div>
-        </div>
+        </button>
     
-        <div class="trips_card">
+        <button type="button" class="trips_card"
+                aria-label="View photos from Spain, 2024">
             <script type="application/json" class="gallery-data">[{"src":"/images/trip_photos/spain/spain1.JPG","caption":"Photo of La Sagrada Familia in Barcelona."},{"src":"/images/trip_photos/spain/spain2.JPG","caption":"Selfie of me and my family in Madrid."},{"src":"/images/trip_photos/spain/spain3.JPG","caption":"Photo of the Plaza de Espana in Seville."},{"src":"/images/trip_photos/spain/spain4.JPG","caption":"Flags of Spain and Valencia on the beach."},{"src":"/images/trip_photos/spain/spain5.JPG","caption":"Fresco in the Museu Nacional d'Art de Catalunya."},{"src":"/images/trip_photos/spain/spain6.JPG","caption":"Tower in Valencia."}]</script>
-            <img src="/images/trip_highlights/spain_highlight.jpg" alt="Highlight photo from my Spain trip" loading="lazy">
+            <img src="/images/trip_highlights/spain_highlight.jpg" alt="Highlight photo from my Spain trip" loading="lazy" decoding="async" width="1200" height="900">
             <div class="trips_card_content">
                 <h3>Spain</h3>
                 <div class="trip_meta">
@@ -158,26 +180,25 @@
                 <p class="trip_location">Madrid, Seville, Valencia, Barcelona</p>
                 <p>Decided to go on a grad trip to Europe starting with Spain. Got to see so much of the country but it still wasn&#39;t enough. Of this trip Madrid and Seville were definitely my favorite.</p>
 
-                <span class="view_trip">View Photos →</span>
+                <span class="view_trip">View Photos &rarr;</span>
             </div>
-        </div>
+        </button>
     
 </section>
 
-<div class="trip_modal" id="tripModal">
+<div class="trip_modal" id="tripModal" role="dialog" aria-modal="true" aria-label="Trip photo gallery">
     <div class="modal_overlay"></div>
     <div class="modal_content">
-        <button class="modal_close">&times;</button>
-
-        <button class="modal_nav prev">&#10094;</button>
+        <button class="modal_nav prev" type="button" aria-label="Previous photo">&#10094;</button>
 
         <div class="modal_image_wrapper">
             <img id="modalImage" src="" alt="">
             <div class="modal_caption" id="modalCaption"></div>
             <div class="modal_dots" id="modalDots"></div>
+            <button class="modal_close" type="button" aria-label="Close gallery">&times;</button>
         </div>
 
-        <button class="modal_nav next">&#10095;</button>
+        <button class="modal_nav next" type="button" aria-label="Next photo">&#10095;</button>
     </div>
 </div>
 
@@ -200,6 +221,7 @@
         let gallery = [];
         let currentIndex = 0;
         let startX = 0;
+        let lastFocused = null;
 
         function openModal(newGallery) {
             gallery = newGallery || [];
@@ -220,16 +242,23 @@
 
             document.body.style.overflow = "hidden";
             modal.classList.add("active");
+            closeBtn.focus();
         }
 
         function closeModal() {
             modal.classList.remove("active");
             document.body.style.overflow = "";
+            // Send focus back to the card that opened the gallery.
+            if (lastFocused) {
+                lastFocused.focus();
+                lastFocused = null;
+            }
         }
 
         function updateImage() {
             const item = gallery[currentIndex];
             modalImage.src = item.src;
+            modalImage.alt = item.caption || "Trip photo";
             modalCaption.textContent = item.caption || "";
             updateDots();
         }
@@ -248,6 +277,9 @@
             modalDots.innerHTML = "";
             gallery.forEach((_, index) => {
             const dot = document.createElement("span");
+            dot.setAttribute("role", "button");
+            dot.setAttribute("tabindex", "0");
+            dot.setAttribute("aria-label", "Go to photo " + (index + 1));
             dot.addEventListener("click", () => {
                 currentIndex = index;
                 updateImage();
@@ -290,6 +322,7 @@
         // Card Click
         cards.forEach(card => {
             card.addEventListener("click", () => {
+                lastFocused = card;
                 // Get gallery data
                 const scriptTag = card.querySelector(".gallery-data");
                 let parsedGallery = [];
@@ -333,9 +366,18 @@
         </main>
 
         <footer>
-    <h2>© 2026 Aleks Haskett</h2>
-    <h3>Last Updated: Feb 22 2026</h3>
+    <p class="footer_contact">
+        <a href="mailto:emadahaskett@gmail.com" onclick="gtag('event', 'outbound_click', {event_category: 'engagement', event_label: 'email_footer'})">emadahaskett@gmail.com</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/emad-haskett/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/WizenedOak" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span aria-hidden="true">·</span>
+        <a href="/assets/Emad_Haskett_Resume.pdf" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'resume_download', {event_category: 'engagement', event_label: 'resume_footer'})">Resume</a>
+    </p>
+    <p class="footer_meta">&copy; 2026 Emad (Aleks) Haskett &middot; Last updated December 24, 2026</p>
 </footer>
+
 
         <script>
             (function() {
@@ -345,6 +387,7 @@
                 window.addEventListener('scroll', function() {
                     let scrollTop = window.scrollY;
                     let docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                    if (docHeight <= 0) return;
                     let scrollPercent = Math.round((scrollTop / docHeight) * 100);
 
                     scrollMarks.forEach(function(mark) {
@@ -358,7 +401,7 @@
                             });
                         }
                     });
-                });
+                }, { passive: true });
             })();
         </script>
     </body>
