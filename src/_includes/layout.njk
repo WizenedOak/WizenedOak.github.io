@@ -4,37 +4,51 @@
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>{{ title }}</title>
+        <meta name="description" content="{{ description or site.tagline }}" />
+        <meta name="author" content="{{ site.name }}" />
+        <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
 
+        {# Open Graph / social previews #}
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="{{ site.name }}" />
+        <meta property="og:title" content="{{ title }}" />
+        <meta property="og:description" content="{{ description or site.tagline }}" />
+        <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+        <meta property="og:image" content="{{ site.url }}/images/about_photos/primary_photo.JPG" />
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link rel="stylesheet" href="/assets/styles.css" />
         <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
-        
+
         {# Favicons #}
         <link rel="icon" type="image/svg+xml" href="/images/favicons/ah_favicon_montserrat.svg">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/favicons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/favicons/favicon-16x16.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/favicons/apple-touch-icon.png">
-        <link rel="shortcut icon" href="/images/favicons/favicon.ico">  
+        <link rel="shortcut icon" href="/images/favicons/favicon.ico">
+
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-4BJS1ND4FZ"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-4BJS1ND4FZ', {
+                anonymize_ip: true,
+                allow_google_signals: false,
+                allow_ad_personalization_signals: false,
+                client_storage: 'none'
+            });
+        </script>
     </head>
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4BJS1ND4FZ"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-4BJS1ND4FZ', {
-            anonymize_ip: true,
-            allow_google_signals: false,
-            allow_ad_personalization_signals: false,
-            client_storage: 'none'
-        });
-    </script>
 
     <body class="page_layout">
         {% include "header.njk" %}
 
-        <main>
+        <main id="main_content">
         {{ content | safe }}
         </main>
 
@@ -48,6 +62,7 @@
                 window.addEventListener('scroll', function() {
                     let scrollTop = window.scrollY;
                     let docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                    if (docHeight <= 0) return;
                     let scrollPercent = Math.round((scrollTop / docHeight) * 100);
 
                     scrollMarks.forEach(function(mark) {
@@ -61,7 +76,7 @@
                             });
                         }
                     });
-                });
+                }, { passive: true });
             })();
         </script>
     </body>

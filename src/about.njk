@@ -1,30 +1,24 @@
 ---
-title: About Me
+title: About | Emad (Aleks) Haskett
+description: "Software engineer at J.P. Morgan Chase in Philadelphia. George Washington University, Computer Engineering. Grew up across nine countries."
 layout: layout.njk
 ---
-
-{# About me vision: 
-I want there to be text in the middle, normal paragraph format.
-Brief intro, about my upbringing, my schooling, my hobbies, and what I enjoy doing professionally 
-
-As you scroll the paragraphs there is images that appear and dissappear on the left and right, associated to what 
-I am talking about.
-#}
 
 <section class="about_card_container">
     <div class="about_card">
         <div class="about_content">
             <div class="about_image">
-                <img src="/images/about_photos/primary_photo.JPG" alt="Headshot of me">
+                <img src="/images/about_photos/primary_photo.JPG" alt="Headshot of Emad (Aleks) Haskett"
+                     width="1000" height="1250" fetchpriority="high" decoding="async">
             </div>
             <div class="about_text">
                 <h2>About Me</h2>
                 <p>
-                    Hello! My name is Emad, though most people call me Aleks. I graduated from George Washington University in 2024, where I 
-                    studied Computer Engineering with a minor in Computer Science. 
+                    Hello! My name is Emad, though most people call me Aleks. I graduated from George Washington
+                    University in 2024, where I studied Computer Engineering with a minor in Computer Science.
                 </p>
                 <p>
-                    Today, I work as a software engineer building and 
+                    Today I'm a software engineer at J.P. Morgan Chase, based in Philadelphia, building and
                     maintaining large-scale enterprise systems designed to be reliable, efficient, and resilient.
                 </p>
             </div>
@@ -34,73 +28,199 @@ I am talking about.
             <div class="about_text">
                 <h2>My Story</h2>
                 <p>
-                    I was born in Virginia but spent most of my childhood overseas. I’m Egyptian-American, my mom is Egyptian and my 
-                    dad is American, and I have one younger sister who I am very close with.
+                    I was born in Virginia but spent most of my childhood overseas. I'm Egyptian-American &mdash; my mom
+                    is Egyptian and my dad is American &mdash; and I have one younger sister who I am very close with.
                 </p>
                 <p>
-                    Because of my father’s work with the Red Cross and later the U.S. Department of State, my family moved every 
-                    two years. In total, I've lived in nine countries: the United States, Egypt, Kenya, Indonesia, Panama, Mexico, Serbia, 
-                    Saudi Arabia, and the UAE.
+                    Because of my father's work with the Red Cross and later the U.S. Department of State, my family
+                    moved every two years. In total, I've lived in nine countries: the United States, Egypt, Kenya,
+                    Indonesia, Panama, Mexico, Serbia, Saudi Arabia, and the UAE.
                 </p>
                 <p>
-                    Constant movement taught me adaptability early. It also gave me a deep appreciation for different perspectives, 
-                    cultures, and ways of thinking - something that influences both how I collaborate and how I approach engineering 
-                    problems today.
+                    Constant movement taught me adaptability early. It also gave me a deep appreciation for different
+                    perspectives, cultures, and ways of thinking &mdash; something that influences both how I
+                    collaborate and how I approach engineering problems today.
                 </p>
             </div>
             <div class="about_image">
-                <img src="/images/about_photos/family_photo.jpg" alt="Photo of me as a child">
+                <img src="/images/about_photos/family_photo.jpg" alt="Emad as a child with his family"
+                     width="1000" height="1250" loading="lazy" decoding="async">
             </div>
         </div>
 
         <div class="about_content">
             <div class="about_text">
                 <h2>My Work</h2>
-                <p>
-                    Professionally, I work building systems that are structured and dependable. At J.P. Morgan Chase, I help modernize and maintain 
-                    enterprise applications that process thousands of credit applications daily. Working in financial systems has strengthened 
-                    my focus on scalability, reliability, and clear communication between teams.
-                </p>
-                <p>
-                    During college, I also worked as a research assistant exploring AI hardware optimization and as a learning assistant helping 
-                    students grasp complex engineering concepts.
-                </p>
+
+                <div class="role">
+                    <div class="role_head">
+                        <h3>Software Engineer I &mdash; J.P. Morgan Chase</h3>
+                        <span class="role_dates">Aug 2024 &ndash; Present &middot; Wilmington, DE</span>
+                    </div>
+
+                    <p class="role_sub">Full-stack Engineer, Service Product Group &middot; May 2026 &ndash; Present</p>
+                    <ul class="role_bullets">
+                        <li>
+                            Built a credit card and credit line increase status application in React and Java/Spring
+                            that <strong>~2,000 customer service specialists use daily</strong> to explain approvals,
+                            declines, and next steps to customers.
+                        </li>
+                        <li>
+                            Modernized AWS infrastructure (ECS, ALBs, NLBs, Route&nbsp;53) and reworked the team's
+                            Jenkins/Spinnaker/Terraform pipeline, then designed a multi-region blue-green deployment
+                            pattern that simplified rollback.
+                        </li>
+                        <li>
+                            <strong>Cut new-hire ramp-up time in half</strong> by overhauling onboarding docs and
+                            process, absorbing ~50% team growth without slowing delivery.
+                        </li>
+                    </ul>
+
+                    <p class="role_sub">Backend Engineer, Auto Originations &middot; Aug 2024 &ndash; May 2026</p>
+                    <ul class="role_bullets">
+                        <li>
+                            Spearheaded a modernization initiative across Auto Technologies, coordinating upstream and
+                            downstream teams to re-architect systems handling
+                            <strong>15,000+ credit applications a day</strong>.
+                        </li>
+                        <li>
+                            Designed the replacement serverless architecture (AWS Lambda, MongoDB, Java/Spring) and the
+                            legacy-to-new data mappings, consolidating several legacy services into one application and
+                            backfilling historical data to keep records consistent.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="role">
+                    <div class="role_head">
+                        <h3>Software Engineer Intern &mdash; J.P. Morgan Chase</h3>
+                        <span class="role_dates">Jun 2023 &ndash; Aug 2023 &middot; Wilmington, DE</span>
+                    </div>
+                    <ul class="role_bullets">
+                        <li>
+                            Built a proof of concept with Apache Flink, Cassandra, and AWS EKS, and presented the
+                            findings and recommendations to the team.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="role">
+                    <div class="role_head">
+                        <h3>George Washington University</h3>
+                        <span class="role_dates">Sep 2020 &ndash; May 2024 &middot; Washington, DC</span>
+                    </div>
+                    <ul class="role_bullets">
+                        <li>
+                            B.S. in Computer Engineering, minor in Computer Science. Worked as a research assistant on
+                            AI hardware optimization and as a learning assistant helping students through complex
+                            engineering concepts.
+                        </li>
+                    </ul>
+                </div>
             </div>
             <div class="about_image">
-                <img src="/images/about_photos/work_photo.jpeg" alt="Professional photo">
+                <img src="/images/about_photos/work_photo.jpeg" alt="Emad at work"
+                     width="1000" height="1250" loading="lazy" decoding="async">
             </div>
         </div>
 
         <div class="about_content">
             <div class="about_image">
-                <img src="/images/about_photos/hobbies_photo.JPG" alt="Photo of me hiking">
+                <img src="/images/about_photos/hobbies_photo.JPG" alt="Emad hiking"
+                     width="1000" height="1250" loading="lazy" decoding="async">
             </div>
             <div class="about_text">
                 <h2>My Interests</h2>
                 <p>
-                    One of my favorite things to do is to go traveling. Due to my upbringing I love getting the chance to see new places and experience
-                    their culture. I also greatly enjoy running long distance and recently have picked up listening to Audiobooks, with my favorite genre
-                    being Fantasy. In my free time I greatly enjoy playing video games with my friends, with recent favorites being Baldur's Gate III
-                    and Rocket League. I have also found great enjoyment recently in working on my personal projects.
+                    One of my favorite things to do is travel. Because of my upbringing, I love getting the chance to
+                    see new places and experience their culture. I also greatly enjoy running long distance, and I've
+                    recently picked up audiobooks &mdash; fantasy being my favorite genre. In my free time I enjoy
+                    playing video games with my friends, with recent favorites being Baldur's Gate III and Rocket
+                    League. Lately I've found a lot of enjoyment in working on my personal projects.
                 </p>
+            </div>
+        </div>
+
+        <div class="about_content about_skills_block">
+            <div class="about_text about_text_wide">
+                <h2>What I Work With</h2>
+                <p class="skills_note">
+                    Everything below is something I've shipped or worked in professionally &mdash; it matches
+                    <a href="/assets/Emad_Haskett_Resume.pdf" target="_blank" rel="noopener noreferrer">my resume</a>
+                    one to one.
+                </p>
+
+                <div class="skill_group">
+                    <h3>Languages</h3>
+                    <div class="tech_stack">
+                        <span class="tech_pill">Java</span>
+                        <span class="tech_pill">JavaScript</span>
+                        <span class="tech_pill">Python</span>
+                        <span class="tech_pill">Node.js</span>
+                        <span class="tech_pill">C</span>
+                        <span class="tech_pill">Kotlin</span>
+                    </div>
+                </div>
+
+                <div class="skill_group">
+                    <h3>Frameworks</h3>
+                    <div class="tech_stack">
+                        <span class="tech_pill">Spring</span>
+                        <span class="tech_pill">React</span>
+                    </div>
+                </div>
+
+                <div class="skill_group">
+                    <h3>Cloud &amp; Tools</h3>
+                    <div class="tech_stack">
+                        <span class="tech_pill">AWS (ECS, EC2, S3, Lambda, DynamoDB, CloudWatch)</span>
+                        <span class="tech_pill">MongoDB</span>
+                        <span class="tech_pill">Kafka</span>
+                        <span class="tech_pill">Kubernetes</span>
+                        <span class="tech_pill">Docker</span>
+                        <span class="tech_pill">Terraform</span>
+                        <span class="tech_pill">Jenkins</span>
+                        <span class="tech_pill">Spinnaker</span>
+                        <span class="tech_pill">Splunk</span>
+                        <span class="tech_pill">Dynatrace</span>
+                        <span class="tech_pill">Flink</span>
+                    </div>
+                </div>
+
+                <div class="skill_group">
+                    <h3>Spoken Languages</h3>
+                    <div class="tech_stack">
+                        <span class="tech_pill">English (Native)</span>
+                        <span class="tech_pill">German (A2)</span>
+                        <span class="tech_pill">Arabic (A1)</span>
+                        <span class="tech_pill">Spanish (A1)</span>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
 </section>
 
 <script>
-const sections = document.querySelectorAll('.about_content');
+(function () {
+  const sections = document.querySelectorAll('.about_content');
+  if (!('IntersectionObserver' in window)) {
+    sections.forEach(s => s.classList.add('visible'));
+    return;
+  }
 
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      sections.forEach(sec => sec.classList.remove('visible'));
-      entry.target.classList.add('visible');
-    }
-  });
-}, {
-  threshold: 0.6
-});
+  // Reveal once and stay revealed. The old version used threshold 0.35 and
+  // cleared every other section, so on narrow screens a section taller than
+  // the viewport could never hit the threshold and its photo never appeared.
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0, rootMargin: '0px 0px -12% 0px' });
 
-sections.forEach(section => observer.observe(section));
+  sections.forEach(section => observer.observe(section));
+})();
 </script>
