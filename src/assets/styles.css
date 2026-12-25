@@ -295,6 +295,61 @@ footer {
     font-weight: 700;
 }
 
+.home_availability {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: clamp(1.25rem, 1.7vw, 1.45rem);
+    font-weight: 600;
+    color: var(--accent-dark);
+    background: rgba(0, 136, 169, 0.09);
+    border: 1px solid rgba(0, 136, 169, 0.3);
+    border-radius: 999px;
+    padding: 0.7rem 1.6rem;
+    line-height: 1.45;
+    text-align: left;
+    opacity: 0;
+    animation: riseIn 0.5s 0.7s ease forwards;
+}
+
+.availability_dot {
+    flex-shrink: 0;
+    width: 0.9rem;
+    height: 0.9rem;
+    border-radius: 50%;
+    background: #1f9d55;
+    box-shadow: 0 0 0 0.35rem rgba(31, 157, 85, 0.18);
+}
+
+/* Block, not flex: the inline <a> and the text around it were each becoming
+   separate flex items, which split the email onto its own column. */
+.about_availability {
+    display: block;
+    font-size: clamp(1.3rem, 1.8vw, 1.5rem) !important;
+    font-weight: 600 !important;
+    color: var(--accent-dark) !important;
+    background: rgba(0, 136, 169, 0.08);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 0.6rem 0.6rem 0;
+    padding: 1.2rem 1.6rem;
+    margin-bottom: 2.4rem !important;
+    line-height: 1.6;
+}
+
+.about_availability .availability_dot {
+    display: inline-block;
+    margin-right: 0.7rem;
+    position: relative;
+    top: -0.1rem;
+}
+
+.about_availability a {
+    font-size: inherit;
+    color: var(--accent-dark);
+    border-bottom: 1px solid currentColor;
+    white-space: nowrap;
+}
+
 .home_actions {
     display: flex;
     flex-wrap: wrap;
@@ -527,7 +582,11 @@ footer {
     aspect-ratio: 4 / 5;
     object-fit: cover;
     border-radius: 1.5rem;
+}
 
+/* Only hide these when JS is confirmed to be running, since it is JS that
+   reveals them. With JS off (or broken) they just stay visible. */
+.js .about_image img {
     opacity: 0;
     transform: scale(0.95);
     transition: opacity 0.8s ease, transform 0.8s ease;
@@ -579,7 +638,7 @@ footer {
        stopped these from filling the row before. */
     display: flex;
     flex-direction: column;
-    /* overflow: hidden (not scroll) — the old overflow-y: scroll put a
+    /* overflow: hidden (not scroll); the old overflow-y: scroll put a
        scrollbar inside every card. */
     overflow: hidden;
 
@@ -810,6 +869,85 @@ footer {
     transform: scale(1.2);
 }
 
+/* ---------------- No-JS fallbacks ---------------- */
+
+/* The card opens a gallery via JS; without it the card is just a card. */
+.no-js .trips_card {
+    cursor: default;
+}
+
+.no-js .view_trip,
+.no-js .trip_modal {
+    display: none;
+}
+
+.trips_fallback {
+    margin: 0 10% 8rem;
+}
+
+.trips_fallback h2 {
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    font-weight: 800;
+    margin-bottom: 0.6rem;
+}
+
+.trips_fallback > p {
+    font-size: 1.4rem;
+    color: var(--ink-soft);
+    margin-bottom: 3rem;
+}
+
+.trips_fallback h3 {
+    font-size: clamp(1.7rem, 2.4vw, 2.2rem);
+    font-weight: 700;
+    margin: 3rem 0 1.4rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid var(--accent);
+}
+
+.gallery_fallback {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(26rem, 1fr));
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+.gallery_fallback figure {
+    margin: 0;
+    background: var(--surface-alt);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 0.3rem 0.8rem rgba(0, 0, 0, 0.25);
+}
+
+.gallery_fallback img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background-color: var(--placeholder);
+}
+
+.gallery_fallback figcaption {
+    padding: 1.2rem 1.4rem;
+    font-size: 1.3rem;
+    line-height: 1.5;
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    .trips_fallback {
+        margin-left: 1.5rem;
+        margin-right: 1.5rem;
+    }
+
+    .gallery_fallback {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* ----------------------------------------------------------
                         Projects Page
 ---------------------------------------------------------- */
@@ -922,7 +1060,7 @@ footer {
 
 .projects_card_content p {
     font-size: 1.5rem;
-    /* overflow-x: scroll removed — it put a horizontal scrollbar under
+    /* overflow-x: scroll removed; it put a horizontal scrollbar under
        every project description. */
     line-height: 1.6;
     color: #555;
@@ -1007,6 +1145,41 @@ footer {
     color: var(--accent);
 }
 
+.info_list {
+    list-style: none;
+    margin: 0 0 1.6rem;
+    padding: 0 clamp(1.6rem, 4vw, 3rem);
+}
+
+.info_list li {
+    position: relative;
+    font-size: clamp(1.3rem, 2.4vw, 1.5rem);
+    line-height: 1.6;
+    color: #2d2d2d;
+    padding-left: 1.8rem;
+    margin-bottom: 0.4rem;
+}
+
+.info_list li::before {
+    content: "\2022";
+    position: absolute;
+    left: 0.4rem;
+    color: var(--accent);
+    font-weight: 700;
+}
+
+.info_list a {
+    font-size: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: color 0.3s ease;
+}
+
+.info_list a:hover,
+.info_list a:focus-visible {
+    color: var(--accent);
+}
+
 .info_icons {
     display: flex;
     flex-wrap: wrap;
@@ -1015,18 +1188,29 @@ footer {
     padding: 2rem 1rem 0.5rem;
 }
 
+/* Every icon sits in an identical square box. The Font Awesome <i> used to
+   be inline, so its width and height were ignored and the two SVG logos
+   rendered larger and spaced differently from the rest. */
 .info_icons a {
     border: none;
     cursor: pointer;
-    line-height: 1;
     display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 4rem;
+    height: 4rem;
+    line-height: 1;
 }
 
 .info_icons i,
 .info_icons img {
-    font-size: 3rem;
-    width: 35px;
-    height: 35px;
+    display: block;
+    width: 3.2rem;
+    height: 3.2rem;
+    font-size: 3.2rem;
+    line-height: 1;
+    vertical-align: middle;
+    text-align: center;
     object-fit: contain;
     transition: transform 0.3s ease, filter 0.3s ease;
 }
@@ -1218,6 +1402,7 @@ footer {
     .home_name,
     .home_role,
     .home_pitch,
+    .home_availability,
     .home_actions,
     .home_email,
     .trips_card,
@@ -1233,7 +1418,7 @@ footer {
         background-clip: border-box;
     }
 
-    .about_image img {
+    .js .about_image img {
         opacity: 1;
         transform: none;
     }

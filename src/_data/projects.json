@@ -1,13 +1,20 @@
 [
   {
-    "title": "alekshaskett.com — This Site",
+    "title": "alekshaskett.com (This Site)",
     "link": "https://github.com/WizenedOak/WizenedOak.github.io",
     "img": "/images/project_photos/website_photo.jpg",
     "alt": "Screenshot of the alekshaskett.com home page",
     "year": "2026",
     "role": "Solo build · Live at alekshaskett.com",
-    "description": "A static portfolio built from scratch — no site builder, no CSS framework. Nunjucks templates and JSON data files generate every page through Eleventy, so content lives in one place and the layout is shared. GitHub Actions rebuilds and deploys to GitHub Pages on every push, and privacy-scoped Google Analytics tracks which sections people actually read. Includes a custom trip gallery with keyboard, swipe and screen-reader support.",
-    "tech": ["Eleventy", "Nunjucks", "JavaScript", "CSS", "GitHub Actions", "GitHub Pages"]
+    "description": "A static portfolio built from scratch, with no site builder and no CSS framework. Nunjucks templates and JSON data files generate every page through Eleventy, so content lives in one place and the layout is shared. GitHub Actions rebuilds and deploys to GitHub Pages on every push, and privacy-scoped Google Analytics tracks which sections people actually read. Includes a custom trip gallery with keyboard, swipe and screen-reader support.",
+    "tech": [
+      "Eleventy",
+      "Nunjucks",
+      "JavaScript",
+      "CSS",
+      "GitHub Actions",
+      "GitHub Pages"
+    ]
   },
   {
     "title": "Ultra-Wideband Indoor Tracking System",
@@ -16,7 +23,11 @@
     "alt": "Photo of the ultra-wideband positioning system hardware in use",
     "year": "2024",
     "role": "Team project · George Washington University",
-    "description": "A precision indoor positioning system built on ultra-wideband radio. We designed and implemented the full stack — hardware setup, anchor and tag configuration, signal processing, and the calibration algorithms that turn raw time-of-flight readings into usable coordinates — and documented the whole build so it can be reproduced.",
-    "tech": ["Embedded C", "Signal Processing", "Hardware Integration"]
+    "description": "A precision indoor positioning system built on ultra-wideband radio. We designed and implemented the full stack, covering hardware setup, anchor and tag configuration, signal processing, and the calibration algorithms that turn raw time-of-flight readings into usable coordinates, then documented the whole build so it can be reproduced.",
+    "tech": [
+      "Embedded C",
+      "Signal Processing",
+      "Hardware Integration"
+    ]
   }
 ]

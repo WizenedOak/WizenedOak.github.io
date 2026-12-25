@@ -1,6 +1,6 @@
 ---
 title: Trips | Aleks Haskett
-description: "Photos and notes from recent trips — Portugal, the UK, Switzerland, Spain, Germany and Japan."
+description: "Photos and notes from recent trips in Portugal, the UK, Switzerland, Spain, Germany and Japan."
 layout: layout.njk
 ---
 <section class="trips_intro">
@@ -31,6 +31,30 @@ layout: layout.njk
         </button>
     {% endfor %}
 </section>
+
+{# Without JS the lightbox cannot open, so every gallery is rendered inline
+   here instead. Browsers with scripting on never parse this; crawlers and
+   link-preview bots that do not run JS read it as ordinary markup. #}
+<noscript>
+    <section class="trips_fallback">
+        <h2>All trip photos</h2>
+        <p>Every photo is shown inline below because JavaScript is turned off.</p>
+
+        {% for trip in trips %}
+            <h3>{{ trip.title }}, {{ trip.year }} &middot; {{ trip.location }}</h3>
+            <ul class="gallery_fallback">
+                {% for photo in trip.gallery %}
+                    <li>
+                        <figure>
+                            <img src="{{ photo.src }}" alt="{{ photo.caption }}" loading="lazy" decoding="async">
+                            {% if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}
+                        </figure>
+                    </li>
+                {% endfor %}
+            </ul>
+        {% endfor %}
+    </section>
+</noscript>
 
 <div class="trip_modal" id="tripModal" role="dialog" aria-modal="true" aria-label="Trip photo gallery">
     <div class="modal_overlay"></div>
