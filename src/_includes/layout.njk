@@ -1,7 +1,10 @@
 <!doctype html>
-<html lang="en-US">
+<html lang="en-US" class="no-js">
     <head>
         <meta charset="utf-8" />
+        {# Runs before first paint, so anything the page hides and then reveals
+           with JS is gated on .js and simply stays visible when JS is off. #}
+        <script>document.documentElement.classList.replace('no-js', 'js');</script>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>{{ title }}</title>
         <meta name="description" content="{{ description or site.tagline }}" />
